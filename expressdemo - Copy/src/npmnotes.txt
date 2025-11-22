@@ -1,0 +1,59 @@
+npm init  // to initialize the neew project
+
+//to install the package
+npm install packagename or npm i packagename
+
+//installing package globally
+npm install -g packagename
+
+//unistall the package
+npm unistall packagename
+
+//updates all the packages with the latest version
+npm update
+
+//to see all the install packages
+npm list
+
+//to run the custom script
+npm run scriptname
+
+//to check the version of the npm
+npm version
+
+//show help
+npm help
+
+//force clean the catch
+npm cache clean
+
+
+what is the express?
+fast unopinionated minimalist web framework for nodejs
+its a flexible nod js framework
+express js fast and lightweight
+
+express give used
+routing 
+midleware
+api server
+integration
+
+where 
+rest apis
+microservices
+single page app
+web app
+auth servers
+chat app
+
+
+Rest api
+    get all users => get/api/users
+    get users with id => get/api/users/id
+
+
+api/valid? name =""    
+
+
+
